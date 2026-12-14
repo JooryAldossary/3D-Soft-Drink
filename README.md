@@ -8,4 +8,4 @@ An individual 3D modeling project created using Blender.
 
 ## Author
 
-Joory Ali Aldossary
+Joory Aldossary
